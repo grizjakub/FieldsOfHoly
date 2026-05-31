@@ -1,0 +1,39 @@
+{
+  "weapons": [
+    {
+      "id": "iron_sword",
+      "name": "Iron Sword",
+      "type": "Melee",
+      "description": "A classic steel blade. Swings in a wide arc in front of you, damaging all enemies caught in the slash."
+    },
+    {
+      "id": "mega_shuriken",
+      "name": "Mega Shuriken",
+      "type": "Thrown",
+      "description": "Throws a giant spinning star that kill everything in its path."
+    }
+  ],
+  "tomes": [
+    {
+      "id": "tome_raw_power",
+      "name": "Tome of Raw Power",
+      "type": "Passive",
+      "description": "Permanently increases all weapon damage. The bonus stacks every time you pick up another copy.",
+      "stat": "+Damage"
+    },
+    {
+      "id": "tome_swiftness",
+      "name": "Tome of Swiftness",
+      "type": "Passive",
+      "description": "Increases the player's movement speed — you zip around the arena faster and dodge more easily.",
+      "stat": "+Movement Speed"
+    },
+    {
+      "id": "tome_frenzy",
+      "name": "Tome of Frenzy",
+      "type": "Passive",
+      "description": "Boosts attack speed across all weapons — your swing rate and projectile fire rate go way up.",
+      "stat": "+Attack Speed"
+    }
+  ]
+}
